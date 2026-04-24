@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Viewer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    margin: 50px;
+}
+
+/* الكارت */
+.cv-card {
+    width: 240px;
+    height: 280px;
+    background: #1e293b;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.cv-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(56,189,248,0.3);
+}
+
+.cv-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 🔥 MODAL VIEWER */
+.viewer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* PDF box */
+.pdf-box {
+    width: 90%;
+    height: 90%;
+    background: #0f172a;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+}
+
+/* iframe */
+.pdf-box iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* زرار إغلاق */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>👨‍💻 Project Team</h1>
+
+<!-- الكارت -->
+<div class="cv-card" onclick="openPDF()">
+    <img src="../project/page/imgs/pro.png">
+</div>
+
+<!-- Viewer -->
+<div class="viewer" id="viewer">
+    <div class="pdf-box">
+        <button class="close-btn" onclick="closePDF()">✖</button>
+        <iframe src="../project/page/cvs/Team-Project.pdf"></iframe>
+    </div>
+</div>
+  <div style="display: flex; justify-content: center; margin-top: 50px; gap: 250px; align-items: center;">
+      <img src="../imgs/mm.png" alt="fd" style="width: 100px">
+    <img src="../imgs/logo-width.png" alt="df" style="width: 200px;">
+  </div>
+<script>
+function openPDF() {
+    document.getElementById("viewer").style.display = "flex";
+}
+
+function closePDF() {
+    document.getElementById("viewer").style.display = "none";
+}
+</script>
+
+</body>
+</html>

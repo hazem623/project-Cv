@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Esraa</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* container */
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 900px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+/* images layout */
+.cv-images {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* card */
+.cv-card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 16px;
+    width: 350px;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.cv-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* image */
+.cv-card img {
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cv-card img:hover {
+    transform: scale(1.03);
+}
+
+/* 🔥 LIGHTBOX */
+#lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    transform: scale(0.8);
+    transition: 0.2s;
+}
+
+#lightbox.show img {
+    transform: scale(1);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>📄 Hi Doc, This is My CV</h1>
+
+    <div class="cv-images">
+
+        <div class="cv-card">
+            <img src="../imgs/SCVar.jpeg" onclick="openImg(this.src)">
+        </div>
+
+        <div class="cv-card">
+            <img src="../imgs/SCVen.jpeg" onclick="openImg(this.src)">
+        </div>
+
+    </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeImg()">
+    <img id="lightbox-img">
+</div>
+
+<script>
+function openImg(src) {
+    const lightbox = document.getElementById("lightbox");
+    const img = document.getElementById("lightbox-img");
+
+    img.src = src;
+    lightbox.style.display = "flex";
+
+    setTimeout(() => {
+        lightbox.classList.add("show");
+    }, 10);
+}
+
+function closeImg() {
+    const lightbox = document.getElementById("lightbox");
+
+    lightbox.classList.remove("show");
+
+    setTimeout(() => {
+        lightbox.style.display = "none";
+    }, 200);
+}
+</script>
+
+</body>
+</html>

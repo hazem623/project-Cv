@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cairo, sans-serif;
+}
+a {
+    text-decoration: none;
+    width: 200px;
+    text-align: center;
+}
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  color: white;  
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  width: 500px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+h2 {
+  color: #facc15;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: #334155;
+  color: white;
+}
+
+input::placeholder {
+  color: #cbd5f5;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #facc15;
+  color: #0f172a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #eab308;
+}
+
+#message {
+  margin-top: 10px;
+  color: #ef4444;
+}
+.flex-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px; /* بدل الفراغ العشوائي */
+  margin-top: 20px;
+}

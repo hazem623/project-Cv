@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Team</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  direction: rtl;
+}
+
+/* الحاوية الرئيسية */
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 30px;
+}
+h4 {
+    color: white;
+    font-size: 1.5em;
+}
+/* الكروت */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* الكرت */
+.card {
+  background: #1e293b;
+  width: 220px;
+  height: 280px;
+  border-radius: 16px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.5);
+}
+
+/* الصورة */
+.card img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  object-fit: cover;
+  border: 2px solid #38bdf8;
+}
+
+/* الاسم */
+.card h3 {
+  color: #fff;
+  margin-top: 140px;
+  font-size: 20px;
+}
+
+/* تأثير خفيف */
+.card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(145deg, transparent, rgba(56,189,248,0.1));
+  top: 0;
+  left: 0;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>👨‍💻 فريق العمل</h1>
+
+  <div class="cards">
+
+    <div class="card" onclick="goTo('p1')">
+      <img src="imgs/Ahmed.jpeg" alt="">
+      <h3>احمد محمود احمد محمد </h3>
+      <h4>نظم المعلومات الاداريه المستوي الاول</h4>
+    </div>
+
+    <div class="card" onclick="goTo('p2')">
+      <img src="imgs/ESR.jpeg" alt="">
+      <h3>اسراء حسن احمد سيد</h3>
+      <h4>نظم المعلومات الاداريه المستوي الاول</h4>
+
+    </div>
+
+    <div class="card" onclick="goTo('p3')">
+      <img src="imgs/ELS.jpeg" alt="">
+      <h3>اسلام يحي جمعه جابر</h3>
+      <h4>نظم المعلومات الاداريه المستوي الاول</h4>
+
+    </div>
+
+    <div class="card" onclick="goTo('p4')">
+      <img src="imgs/ASM.jpeg" alt="">
+      <h3>اسماء قطب عبدالمطلب قطب</h3>
+      <h4>نظم المعلومات الاداريه المستوي الاول</h4>
+    </div>
+  </div>
+  <div style="display: flex; justify-content: center; margin-top: 50px; gap: 250px; align-items: center;">
+    <img src="imgs/logo-width.png" alt="" style="width: 200px;">
+    <img src="imgs/mm.png" alt="" style="width: 100px">
+  </div>
+</div>
+
+<script>
+function goTo(person) {
+  window.open(`cvs/${person}.html`, "_blank");
+}
+</script>
+
+</body>
+</html>

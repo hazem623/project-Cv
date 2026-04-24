@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* روابط */
+a {
+    text-decoration: none;
+    color: inherit;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #facc15;
+  color: #0f172a;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+
+}
+
+ul {
+    list-style: none;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+header h1 span {
+    display: block;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+header button {
+    background: #facc15;
+    color: #0f172a;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+header button:hover {
+    background: #eab308;
+    transform: translateY(-2px);
+}
+
+/* Section */
+.info {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #1e293b;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.info h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Paragraph */
+.info p {
+    font-size: 18px;
+    color: #cbd5f5;
+    margin-bottom: 20px;
+}
+
+/* Image */
+.info img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin: 20px 0;
+    transition: 0.3s;
+}
+
+.info img:hover {
+    transform: scale(1.03);
+}
+
+/* List */
+.info ul {
+    margin-top: 20px;
+}
+
+.info ul li {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.info ul li:hover {
+    color: #facc15;
+}
